@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Monse 💛</title>
+<meta name="description" content="Te amo mucho Monse, eres mi persona favorita.">
+<style>
+:root{
+  --bg:#0b0f14; --y:#ffd84d; --w:#f7f7f7; --card:rgba(255,255,255,.06);
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--w);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, "Noto Color Emoji", "Apple Color Emoji", sans-serif;
+  background: radial-gradient(1200px 800px at 50% -200px, #1a1f29 0%, var(--bg) 60%);
+  display:grid; place-items:center; padding:18px;
+}
+.card{
+  width:min(920px, 96vw);
+  background: var(--card);
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:22px; padding:20px; text-align:center;
+  box-shadow:0 20px 50px rgba(0,0,0,.45); backdrop-filter: blur(6px);
+}
+h1{font-size:clamp(26px,5.4vw,46px); margin:.2em 0 .1em}
+h1 span{color:var(--y); text-shadow:0 0 14px rgba(255,216,77,.45)}
+p.lead{opacity:.95; font-size:clamp(16px,3.5vw,20px); margin:6px 0 14px}
+.grid{
+  display:grid; gap:12px; grid-template-columns: 1fr; margin-top:10px;
+}
+@media(min-width:720px){
+  .grid{ grid-template-columns: 1fr 1fr; }
+}
+.photo{
+  position:relative; overflow:hidden; border-radius:18px; 
+  border: 1px solid rgba(255,255,255,.12);
+}
+.photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+.badge{ position:absolute; bottom:10px; right:10px; background:rgba(0,0,0,.45); border:1px solid rgba(255,255,255,.2);
+  padding:.35em .7em; border-radius:999px; font-weight:700; }
+.btn{ display:inline-block; margin-top:14px; padding:12px 16px; border-radius:14px;
+  border:1px solid rgba(255,255,255,.18); color:#1b1b1b; background:var(--y); font-weight:800; text-decoration:none;
+  box-shadow:0 10px 18px rgba(255,216,77,.35);
+}
+footer{margin-top:10px; font-size:12px; opacity:.7}
+.heart{font-size:22px; animation:pulse 1.9s ease-in-out infinite; display:inline-block}
+@keyframes pulse{0%,100%{transform:scale(.96)} 50%{transform:scale(1.08)}}
+</style>
+</head>
+<body>
+  <main class="card" role="main" aria-label="Carta para Monse">
+    <h1>Te amo mucho <span>Monse</span> <span class="heart">💛</span></h1>
+    <p class="lead">Eres mi persona favorita. Gracias por cada momento, por tu risa y por todo lo que somos. 🌼✨</p>
+    <section class="grid">
+      <figure class="photo"><img src="foto1.jpg" alt="Nosotros 1"><figcaption class="badge">Tú y yo</figcaption></figure>
+      <figure class="photo"><img src="foto2.jpg" alt="Nosotros 2"><figcaption class="badge">Siempre</figcaption></figure>
+    </section>
+    <a class="btn" href="https://wa.me/?text=Monse%2C%20te%20amo%20%F0%9F%92%9B%20Eres%20mi%20persona%20favorita.">Compartir por WhatsApp</a>
+    <footer>Hecho con amor • 21 Sep 2025</footer>
+  </main>
+</body>
+</html>
